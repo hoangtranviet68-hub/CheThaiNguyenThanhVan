@@ -2,9 +2,9 @@ import React, { useState } from 'react';
 import { Leaf, PhoneCall, MapPin, MessageCircle, Clock, ShieldCheck, CheckCircle2, ChevronRight, Facebook } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import heroImage from './assets/images/background.png';
-import imgPhothong from './assets/images/Chè phổ thông thường nhật.jpg';
-import imgCaocap from './assets/images/Chè cao cấp.jpg';
-import imgQuatang from './assets/images/Quà tặng.jpg';
+import imgPhothong from './assets/images/che-pho-thong-thuong-nhat.jpg';
+import imgCaocap from './assets/images/che-cao-cap.jpg';
+import imgQuatang from './assets/images/qua-tang.jpg';
 import aboutImage from './assets/images/regenerated_image_1777976586296.png';
 
 const phoneNumber = "0916054900";
