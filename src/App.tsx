@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Leaf, PhoneCall, MapPin, MessageCircle, Clock, ShieldCheck, CheckCircle2, ChevronRight, Facebook } from 'lucide-react';
+import { Leaf, PhoneCall, MapPin, MessageCircle, Clock, ShieldCheck, CheckCircle2, ChevronRight, Facebook, Award } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import heroImage from './assets/images/background.png';
 import imgPhothong from './assets/images/che-pho-thong-thuong-nhat.jpg';
@@ -27,7 +27,7 @@ export default function App() {
     },
     {
       title: "Chè Tân Cương Cao Cấp",
-      description: "Được tuyển chọn từ những búp non tươi nhất. Hương thơm cốm nồng nàn, nước vàng bùi ngậy.",
+      description: "Trà Tôm nõn thượng hạng với thành phần lên tới 70% là các búp nõn của giống chè Bắc cổ, cho nước xanh trong, hương thơm, vị đượm, ngọt hậu lâu.",
       icon: <ShieldCheck className="w-6 h-6" />,
       image: imgCaocap,
       highlight: "Tuyển Chọn Búp Non",
@@ -112,17 +112,17 @@ export default function App() {
                   Tinh hoa <span className="text-green-400 italic font-normal">Chè Tân Cương</span> thượng hạng
                 </h1>
                 <p className="text-lg md:text-xl text-stone-200 mb-8 leading-relaxed max-w-xl">
-                  Đại lý Chè Thanh Vân chuyên cung cấp sỉ và lẻ các loại chè Tân Cương Thái Nguyên chuẩn vị, đậm đà, thơm hương, xanh nước – giữ trọn vẹn tinh hoa quê nhà
+                  Với bề dày hơn 20 năm kinh nghiệm, Đại lý Chè Thanh Vân chuyên cung cấp sỉ và lẻ các loại chè Tân Cương Thái Nguyên chuẩn vị, đậm đà – giữ trọn vẹn tinh hoa quê nhà.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 mt-2">
                   <a 
-                    href={zaloUrl}
+                    href={facebookUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex-1 sm:flex-none inline-flex justify-center items-center gap-2 bg-primary hover:bg-primary-light text-white px-8 py-4 rounded-full text-base font-medium shadow-md shadow-black/20 transition-all hover:-translate-y-1 hover:shadow-lg"
                   >
-                    <MessageCircle className="w-5 h-5" />
-                    Tư vấn qua Zalo
+                    <Facebook className="w-5 h-5" />
+                    Tư vấn qua Facebook
                   </a>
                   <a 
                     href={`tel:${phoneNumber}`}
@@ -154,8 +154,8 @@ export default function App() {
               </div>
               <div className="w-1.5 h-1.5 rounded-full bg-stone-300 hidden md:block"></div>
               <div className="flex items-center gap-2">
-                <Clock className="w-6 h-6 text-primary" />
-                <span className="font-medium text-stone-700">Phục Vụ Tận Tâm</span>
+                <Award className="w-6 h-6 text-primary" />
+                <span className="font-medium text-stone-700">Hơn 20 Năm Uy Tín</span>
               </div>
             </div>
           </div>
@@ -232,17 +232,28 @@ export default function App() {
               <div className="lg:w-1/2">
                 <span className="text-primary font-bold tracking-wider uppercase text-sm mb-3 block">Về Chúng Tôi</span>
                 <h2 className="text-3xl md:text-4xl font-serif font-bold text-stone-900 mb-6">Trọn Vẹn Hương Vị Trà Việt Nam</h2>
+                
+                <div className="bg-primary/5 border-l-4 border-primary p-5 mb-6 rounded-r-xl flex items-start gap-4">
+                  <div className="bg-white p-2 rounded-lg shadow-sm text-primary">
+                    <span className="font-serif font-bold text-2xl">20+</span>
+                  </div>
+                  <div>
+                    <p className="font-bold text-stone-900 md:text-lg">Kinh nghiệm uy tín</p>
+                    <p className="text-stone-600 text-sm mt-0.5">Truyền thống kinh doanh gia đình vững bền qua năm tháng.</p>
+                  </div>
+                </div>
+
                 <p className="text-stone-600 text-lg leading-relaxed mb-6">
-                  Tọa lạc ngay giữa Thủ đô Hà Nội, <strong>Đại Lý Chè Thanh Vân</strong> là điểm đến tin cậy của những người sành trà. Chúng tôi mang đến những lá chè ngon nhất từ miền đất Tân Cương, tỉnh Thái Nguyên – cái nôi của trà Việt.
+                  Tọa lạc ngay giữa Thủ đô Hà Nội, <strong>Đại Lý Chè Thanh Vân</strong> là điểm đến tin cậy của những người sành trà, mang đến những lá chè ngon nhất từ miền đất Tân Cương, tỉnh Thái Nguyên – cái nôi của trà Việt.
                 </p>
                 <p className="text-stone-600 text-lg leading-relaxed mb-8">
-                  Quy trình tuyển chọn gắt gao kết hợp với sự tận tâm trong dịch vụ, Thanh Vân không chỉ bán chè, mà là người kết nối bạn với những giá trị văn hóa thưởng trà lâu đời.
+                  Quy trình tuyển chọn gắt gao giúp Thanh Vân duy trì chất lượng ổn định qua năm tháng, không chỉ bán chè mà còn kết nối bạn với giá trị cốt lõi của thưởng trà.
                 </p>
                 
                 <ul className="space-y-4 mb-8">
                   {[
                     "Chất lượng trà luôn ổn định, đúng chuẩn Tân Cương.",
-                    "Giá cả hợp lý dành cho cả khách lẻ và mua số lượng lớn.",
+                    "Giá cả hợp lý, Free ship mọi tỉnh thành cho đơn từ 2kg",
                     "Sẵn sàng tư vấn loại chè phù hợp với từng khẩu vị."
                   ].map((point, index) => (
                     <li key={index} className="flex items-start gap-3">
