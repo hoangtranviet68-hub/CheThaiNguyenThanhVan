@@ -219,8 +219,8 @@ export default function App() {
         <section id="about" className="py-24 bg-white relative">
           <div className="absolute top-0 right-0 w-1/3 h-full bg-primary/5 blur-[120px] rounded-full pointer-events-none"></div>
           <div className="max-w-6xl mx-auto px-4 md:px-6 relative">
-            <div className="flex flex-col lg:flex-row items-center gap-16">
-              <div className="lg:w-1/2 relative hidden md:block">
+            <div className="flex flex-col-reverse lg:flex-row items-center gap-16">
+              <div className="w-full lg:w-1/2 relative">
                 <div className="aspect-[4/3] md:aspect-square rounded-[2.5rem] overflow-hidden shadow-lg relative border-4 border-stone-50">
                   <img 
                     src={aboutImage} 
