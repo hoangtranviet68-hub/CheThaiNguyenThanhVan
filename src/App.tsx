@@ -121,7 +121,7 @@ export default function App() {
                     rel="noopener noreferrer"
                     className="flex-1 sm:flex-none inline-flex justify-center items-center gap-2 bg-primary hover:bg-primary-light text-white px-8 py-4 rounded-full text-base font-medium shadow-md shadow-black/20 transition-all hover:-translate-y-1 hover:shadow-lg"
                   >
-                    <Facebook className="w-5 h-5" />
+                    <MessageCircle className="w-5 h-5" />
                     Tư vấn qua Facebook
                   </a>
                   <a 
