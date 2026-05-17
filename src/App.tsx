@@ -34,8 +34,8 @@ export default function App() {
       highlightDesc: "Giữ tinh hoa chè Thái Nguyên."
     },
     {
-      title: "Dịch Vụ Mua SỈ và Quà Tặng",
-      description: "Cung cấp số lượng lớn cho quán trà, doanh nghiệp và đóng gói sang trọng để làm quà lưu niệm.",
+      title: "Dịch Vụ Mua Sỉ và Quà Tặng",
+      description: "Cung cấp đơn hàng số lượng lớn cho quán trà kinh doanh, đơn hàng đóng gói sang trọng để làm quà biếu, tặng cho doanh nghiệp, họ hàng.",
       icon: <CheckCircle2 className="w-6 h-6" />,
       image: imgQuatang,
       highlight: "Đóng Gói Tiêu Chuẩn",
@@ -253,7 +253,7 @@ export default function App() {
                 <ul className="space-y-4 mb-8">
                   {[
                     "Chất lượng trà luôn ổn định, đúng chuẩn Tân Cương.",
-                    "Giá cả hợp lý, Free ship mọi tỉnh thành cho đơn từ 2kg",
+                    "Giá cả hợp lý, Freeship mọi tỉnh thành cho đơn hàng từ 2kg.",
                     "Sẵn sàng tư vấn loại chè phù hợp với từng khẩu vị."
                   ].map((point, index) => (
                     <li key={index} className="flex items-start gap-3">
